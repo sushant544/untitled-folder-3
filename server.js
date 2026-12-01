@@ -92,8 +92,8 @@ const server = http.createServer((request, response) => {
     return;
   }
 
-  if (request.method === 'GET' && (request.url === '/' || request.url === '/bro.html')) {
-    serveFile(response, 'bro.html', 'text/html; charset=utf-8');
+  if (request.method === 'GET' && (request.url === '/' || request.url === '/bro.html' || request.url === '/index.html')) {
+    serveFile(response, 'index.html', 'text/html; charset=utf-8');
     return;
   }
 
