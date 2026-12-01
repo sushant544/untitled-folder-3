@@ -87,7 +87,7 @@ async function askOpenAI(response, request) {
 }
 
 const server = http.createServer((request, response) => {
-  if (request.method === 'POST' && request.url === '/ask') {
+  if (request.method === 'POST' && (request.url === '/ask' || request.url === '/api/ask')) {
     askOpenAI(response, request);
     return;
   }
